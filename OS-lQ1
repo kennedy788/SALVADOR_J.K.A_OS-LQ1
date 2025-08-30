@@ -1,0 +1,124 @@
+C:\Users\Lenovo>cd downloads
+
+C:\Users\Lenovo\Downloads>md SALVADOR_J.K.A_OS_LQ1
+
+C:\Users\Lenovo\Downloads>cd SALVADOR_J.K.A_OS-LQ1
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1>md src common installer cache user
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1>cd src
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\src>md a\b\c\d\e\f\g
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\src>cd..\common
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\common>md h\i\j\k\l\m
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\common>cd..\installer
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\installer>md installer_folder
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\installer>cd..\cache
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\cache>md a b c d e f g h i j k l m n o p q r s t u v w x y z
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\cache>md 1 2 3 4 5 6 7 8 9 "10"
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\cache>cd..\user
+    
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>md user_jerico user_eliza user_juan
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>cd user_jerico
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>md user_profile user_settings user_preferences
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>cd user_profile
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_profile>md "jerico estabillo'
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_profile>cd..\user_settings
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings>md OSversion Appversion
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings>cd..
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>xcopy "user_jerico" "user_eliza" /E /I
+0 File(s) copied
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>xcopy "user_jerico" "user_juan" /E /I
+0 File(s) copied
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>cd user_eliza
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza>cd user_profile
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza\user_profile>ren "jerico estabillo" "eliza taylor"
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza\user_profile>cd..\..\user_juan\user_profile
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_juan\user_profile>ren "jerico estabillo" "juan pablo"
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_juan\user_profile>cd..\..\user_jerico\user_settings
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings>cd Appversion
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings\Appversion>md "sampleApp_v2" "sampleApp_v3" "sampleApp_v5"
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings\Appversion>move sampleApp_v3 ..\..\..\user_eliza\user_settings\Appversion
+        1 dir(s) moved.
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings\Appversion>move sampleApp_v5 ..\..\..\user_juan\user_settings\Appversion
+        1 dir(s) moved.
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings\Appversion>cd..\..
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>cd user_settings
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings>rd OSversion
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico\user_settings>cd..\..\user_eliza\user_settings
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza\user_settings>rd OSversion
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza\user_settings>cd..\..\user_juan\user_settings
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_juan\user_settings>rd OSversion
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_juan\user_settings>cd..\..
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>cd user_juan
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_juan>ren "user_preferences" "mode"
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_juan>cd..\user_jerico
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>ren "user_preferences" "mode'
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>cd..\user_eliza
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza>ren "user_preferences" "mode"
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_eliza>cd..\..\
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1>cd user
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>move user_juan\mode ..\installer
+        1 dir(s) moved.
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>cd user_jerico
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user\user_jerico>cd..\
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>move user_jerico\mode ..\installer
+Overwrite C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\installer\mode? (Yes/No/All): no
+        1 dir(s) moved.
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>move user_eliza\mode ..\installer
+Overwrite C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\installer\mode? (Yes/No/All): no
+        1 dir(s) moved.
+
+C:\Users\Lenovo\Downloads\SALVADOR_J.K.A_OS-LQ1\user>cd..
